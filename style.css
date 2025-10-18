@@ -1,0 +1,210 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/* .box{
+    width: 500px;
+    height: 500px;
+    background-color: gray;
+    margin-left: 200px;
+    text-align: center;
+    align-content: center;
+} */
+
+
+
+/* .big{
+    width: 90%;
+    height: 500px;
+    background-color: blue;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.box{
+    width: 100px;
+    height: 100px;
+}
+.box1{
+    background-color: red;
+    align-self: flex-start;
+}
+.box2{
+    background-color: black;
+}
+.box3{
+    background-color: green;
+    align-self: flex-end;
+} */
+
+
+.big{
+    width: 90%;
+    height: 500px;
+    background-color: blue;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+div{
+    width: 100px;
+    height: 100px;
+}
+.box1{
+    background-color: green;
+    align-self: flex-end;
+}
+.box2{
+    background-color: red;
+    align-self: center;
+
+}
+.box3{
+    background-color: black;
+    align-self: flex-start;
+}
+.box4{
+    background-color: black;
+    align-self: flex-start;
+}
+.box4{
+    background-color: green;
+    align-self: flex-start;
+}
+.box5{
+    background-color: red;
+    align-self:center ;
+}
+.box6{
+    background-color: black;
+    align-self: flex-end ;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* align-self => otasi boicha joylashuvi */
+/* start => chap */
+/* center => markaz */
+/* end => ixiri */
+
+
+
+
+
+
+
+
+
+
+
+
+/* text-align => matinlarni qator boulab joylashtiradi */
+/* start => chap */
+/* center => markaz */
+/* end => oxiri */
+/* ali */
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* flex-wrap => otasiga sig'magan elementlar pasga davom etiradi */
